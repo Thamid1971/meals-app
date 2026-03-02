@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@keyframes slideFade {
+  0% { opacity: 0; transform: translateX(50px); }
+  10% { opacity: 1; transform: translateX(0); }
+  90% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(-50px); }
+}
+
+.hero-image {
+  animation: slideFade 6s ease-in-out infinite;
+}
