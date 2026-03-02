@@ -1,16 +1,44 @@
-# React + Vite
+# MealHub (Meals App)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite meals app powered by [TheMealDB](https://www.themealdb.com/). Browse meals by category, search instantly, open a full recipe page, and save your favorites.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Hero carousel**: sliding featured meals (clickable → opens recipe)
+- **Category browsing**: switch categories (Seafood, Chicken, Beef, Vegetarian, Dessert)
+- **Search**: debounced search with a dropdown results panel (clickable → opens recipe)
+- **Recipe page**: ingredients + instructions + **YouTube link** (when available)
+- **Favorites**: save/remove meals from cards and recipe page (persisted in `localStorage`)
 
-## React Compiler
+## Routes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home**: `/`
+- **Recipe**: `/recipe/:id`
+- **Favorites**: `/favorites`
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React** + **Vite**
+- **React Router**
+- **Tailwind CSS**
+- **Axios**
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Then open the URL shown in your terminal (usually `http://localhost:5173`).
+
+## Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## Notes
+
+- Favorites are stored in the browser under `localStorage` key: `mealhub:favorites`.
